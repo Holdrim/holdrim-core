@@ -19,22 +19,22 @@
     "build:web-graph": "esbuild engine/web/src/home-graph.js --bundle --format=esm --minify --target=es2022 --outfile=engine/web/home-graph.js --external:/engine/core/fingerprint.js"
   },
   "dependencies": {
-    "jose": "^6.0.0",
-    "linkedom": "^0.18.13",
-    "react": "^19.3.0",
-    "react-dom": "^19.3.0"
+    "jose": "^6.3.1",
+    "linkedom": "^0.18.15",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "optionalDependencies": {
-    "@google-cloud/firestore": "^9.2.0",
-    "pg": "^8.13.0"
+    "@google-cloud/firestore": "^9.4.1",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^22.10.0",
+    "@types/node": "^22.20.8",
     "esbuild": "^0.28.2",
-    "eslint": "^10.11.0",
-    "playwright-core": "1.63.0",
-    "typescript": "7.0.2"
+    "eslint": "^10.17.0",
+    "playwright-core": "1.66.1",
+    "typescript": "7.1.2"
   },
   "bin": {
     "holdrim": "engine/cli/holdrim.ts"
